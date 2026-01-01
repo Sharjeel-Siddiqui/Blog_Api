@@ -1,0 +1,24 @@
+ktor:
+  application:
+    modules:
+      - com.backend.ApplicationKt.module
+  deployment:
+    port: 8080
+jwt:
+  domain: "https://jwt-provider-domain/"
+  audience: "jwt-audience"
+  realm: "ktor sample app"
+
+
+
+#database:
+#  url: "jdbc:mysql://localhost:3306/ktor_blog_api_db"
+#  user: "root"
+#  driver: "com.mysql.cj.jdbc.Driver"
+
+
+database:
+  url: "jdbc:mysql://localhost:3306/ktor_blog_api_database"
+  user: "ktor_blog_api_database_usernew"
+  driver: "com.mysql.cj.jdbc.Driver"
+
